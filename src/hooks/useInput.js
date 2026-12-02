@@ -7,6 +7,8 @@ function useInput(defaultValue = '') {
   //   setValue(target.value);
   // } wx
 
+  sebentar tambah ini
+
   return [value, handleValueChange, setValue];
 }
 
