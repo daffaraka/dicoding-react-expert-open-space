@@ -3,13 +3,11 @@ import { useState } from 'react';
 function useInput(defaultValue = '') {
   const [value, setValue] = useState(defaultValue);
 
-  // function handleValueChange({ target }) {
-  //   setValue(target.value);
-  // } wx
-
-  sebentar tambah ini
-  eqwe
-  return [value, handleValueChange, setValue];
+  function handleValueChange({ target }) {
+    setValue(target.value);
+  }
+}
+n[value, handleValueChange, setValue];
 }
 
 export default useInput;
