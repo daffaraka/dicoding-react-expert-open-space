@@ -8,7 +8,7 @@ function useInput(defaultValue = '') {
   // } wx
 
   sebentar tambah ini
-
+  eqwe
   return [value, handleValueChange, setValue];
 }
 
