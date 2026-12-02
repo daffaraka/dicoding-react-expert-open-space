@@ -51,7 +51,7 @@ describe('LoginInput component', () => {
 
     it('should call login function when login button is clicked', async () => {
         const mockLogin = vi.fn();
-        render(<LoginInput input={mockLogin} />);
+        render(<LoginInput login={mockLogin} />);
 
         // Arrange
         const usernameInput = await screen.getByPlaceholderText('Username');
